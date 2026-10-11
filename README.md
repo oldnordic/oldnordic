@@ -4,6 +4,8 @@ Systems engineer. I build developer tools and databases in Rust.
 
 Current focus: compiler-grade code intelligence, embedded graph databases, and LLM inference tooling.
 
+[![AI-Atlas](https://getaiatlas.com/api/badge/oldnordic)](https://getaiatlas.com/u/oldnordic)
+
 ---
 
 ## Projects
